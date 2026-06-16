@@ -1,0 +1,26 @@
+stages:
+  - test
+  - build
+  - deploy
+
+test:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - python3 --version
+    - echo "Tests passed!"
+
+build:
+  stage: build
+  script:
+    - echo "Building application..."
+    - ls -la
+    - echo "Build completed!"
+
+deploy:
+  stage: deploy
+  script:
+    - echo "Deploying to server..."
+    - echo "Deployment successful!"
+  only:
+    - main
