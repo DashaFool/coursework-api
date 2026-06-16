@@ -49,4 +49,3 @@ jobs:
       run: |
         echo "Deploying to server..."
         echo "Deployment successful!"
-
